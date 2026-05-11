@@ -1,0 +1,88 @@
+.card-heading{
+    margin-bottom: 3.2rem;
+}
+.card {
+  list-style: none;
+  width: 300px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px;
+  
+  /* box shadow */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  /* smooth hover */
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* image styling */
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* content spacing */
+.card-content {
+  margin-top: 10px;
+}
+
+/* headings */
+.card-content h3 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+/* paragraphs */
+.card-content p {
+  margin: 6px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* button styling */
+.card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #6c63ff;
+  cursor: pointer;
+}
+
+/* link inside button */
+.card button a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* button hover */
+.card button:hover {
+  background: #5548e0;
+}
+
+.super_hit{
+  background-color: #7dcea0;
+}
+
+.average{
+  background-color: #f7dc6f;
+}
+.rating {
+  padding: 0.3rem 1.8rem;
+  color: #000;
+  margin-left: 1.2rem;
+  border-radius: 100rem;
+  -webkit-border-radius: 100rem;
+  -moz-border-radius: 100rem;
+  -ms-border-radius: 100rem;
+  -o-border-radius: 100rem;
+} 

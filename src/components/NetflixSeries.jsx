@@ -1,0 +1,66 @@
+const NetflixSeries = () => {
+  const name = "Queen Of Tears";
+  const rating = 8.2;
+  const summary = "Baek Hyun-woo and Hong Hae-in navigate a tense relationship,both at home and at work. But upon deciding his future, Hyun-woo pays a visit to his family."
+   const category = () => {
+    const cat = 'RomCom';//
+    return cat;
+   };
+  let age = 26;
+     const canWatch = () => {
+    if(age >= 18) return "Watch Now";
+    return "Not Available";
+   };
+  // let  canWatch = "Not Available";
+  // if(age >= 18) canWatch = "Watch Now";
+  // if(age < 18){
+  //   return (
+  //   <div>
+  //     <div>
+  //       <img src="pic.png" alt="" width="40%" height="40%" />
+  //     </div>
+  //     <h2>Name:{name}</h2>
+  //     <h3>Rating:{10 + 3}</h3>
+  //     <p>
+  //       Summary: {summary}
+  //     </p>
+  //     <p>Category :{category()}</p>
+  //     <button>Not Available</button>
+  //   </div>
+
+  // );
+  // }
+  // {
+  return (
+    <div>
+      <div>
+        <img src="pic.png" alt="" width="40%" height="40%" />
+      </div>
+      <h2>Name:{name}</h2>
+      <h3>Rating:{10 + 3}</h3>
+      <p>
+        Summary: {summary}
+      </p>
+      <p>Category :{category()}</p>
+      <button>{canWatch()}</button>
+      {/* <button>{canWatch}</button> */}
+        {/* <button>{age >= 18 ? "Watch Now" : "Not Available"}</button> */}
+    </div>
+
+  );
+};
+export default NetflixSeries;
+export const Header = () => {
+  return(
+   <>
+   <p>This is My Header</p>
+   </>
+  );
+};
+export const Footer = () => {
+  return(
+   <>
+   <p>Made with Love @copywrite 2026</p>
+   </>
+  );
+};
